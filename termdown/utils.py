@@ -24,7 +24,7 @@ TIMEDELTA_REGEX = re.compile(
 )
 
 
-def format_seconds(seconds, hide_seconds=False):
+def format_seconds(seconds, hide_seconds=False, show_zero_units=False):
     """
     Returns a human-readable string representation of the given amount
     of seconds.
@@ -40,7 +40,9 @@ def format_seconds(seconds, hide_seconds=False):
         ("m", 60),
         ("s", 1),
     ):
-        if seconds >= period_seconds and not (hide_seconds and period == "s"):
+        if hide_seconds and period == "s":
+            break
+        if seconds >= period_seconds or (show_zero_units and output):
             output += str(int(seconds / period_seconds))
             output += period
             output += " "

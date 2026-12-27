@@ -39,6 +39,7 @@ options:
                         Add TEXT to the beginning of --voice and --exec annunciations (except per-second ones)
   -q, --quit-after N    Quit N seconds after countdown (use with -b or -t) or terminate stopwatch after N seconds
   -s, --no-seconds      Don't show seconds (except for last minute of countdown and first minute of stopwatch)
+  --show-zero-units     Show zero units in the countdown, e.g. 1h 0m 5s
   -t, --text TEXT       Text to display at end of countdown
   -T, --title TITLE     Text to display on top of countdown/stopwatch
   -W, --no-window-title

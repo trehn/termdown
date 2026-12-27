@@ -60,7 +60,9 @@ def countdown(ui, args):
                 )
             else:
                 countdown_text = format_seconds(
-                    seconds_left, hide_seconds=args.no_seconds
+                    seconds_left,
+                    hide_seconds=args.no_seconds,
+                    show_zero_units=args.show_zero_units,
                 )
 
             with ui.curses_lock:
