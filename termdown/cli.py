@@ -138,6 +138,11 @@ parser.add_argument(
     help="Don't show seconds (except for last minute of countdown "
     "and first minute of stopwatch)",
 )
+parser.add_argument(
+    "--show-zero-units",
+    action="store_true",
+    help="Show zero units in the countdown, e.g. 1h 0m 5s",
+)
 parser.add_argument("-t", "--text", help="Text to display at end of countdown")
 parser.add_argument(
     "-T", "--title", help="Text to display on top of countdown/stopwatch"
